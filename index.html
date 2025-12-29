@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FlashEnglish</h1>
+            <p class="subtitle">Aprenda inglês com flashcards interativos</p>
+        </header>
+
+        <div class="feedback" id="feedback"></div>
+
+        <div class="form-card">
+            <h2 class="form-title">Adicionar Novo Flashcard</h2>
+            <form id="flashcardForm">
+                <div class="form-group">
+                    <label for="question">Pergunta:</label>
+                    <input 
+                        type="text" 
+                        id="question" 
+                        placeholder="Ex: Inglês é importante?"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="answer">Resposta:</label>
+                    <textarea 
+                        id="answer" 
+                        placeholder="Ex: Inglês é a língua mais falada no mundo, é essencial para comunicação global."
+                        required
+                    ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Adicionar Flashcard</button>
+            </form>
+        </div>
+
+        <div class="flashcards-container" id="flashcardsContainer"></div>
+
+        <div class="empty-message" id="emptyMessage" style="display: none;">
+            <p>Nenhum flashcard criado ainda</p>
+            <p style="font-size: 14px;">Crie seu primeiro flashcard acima para começar a estudar!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
